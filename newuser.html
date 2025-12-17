@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Add New User</title>
+</head>
+<body>
+<h2>Add New User</h2>
+<form action="/add_user" method="POST">
+    <label for="msisdn">MSISDN:</label><br>
+    <input type="text" id="msisdn" name="msisdn" pattern="(\+91)?[6-9]\d{9}" title="Phone number must start with +91 and contain 10 digits" required><br><br>
+    <input type="submit" value="Add User">
+</form>
+</body>
+</html>
+

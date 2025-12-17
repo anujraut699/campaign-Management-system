@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Address Book</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body class="bg-light d-flex justify-content-center align-items-center vh-100">
+
+<div class="container">
+    <div class="row justify-content-center">
+        <div class="col-md-6">
+            <div class="card shadow-lg rounded-4 p-4">
+                <h3 class="text-center mb-4">Address Book Dashboard</h3>
+                <div class="d-grid gap-3">
+                    <button class="btn btn-success btn-lg" onclick="createAddressBook()">Create Address Book</button>
+                    <button class="btn btn-primary btn-lg" onclick="createCampaign()">Create Campaign</button>
+                    <button class="btn btn-danger btn-lg" onclick="deleteAddressBook()">Delete Address Book</button>
+                    <button class="btn btn-secondary btn-lg" onclick="listAddressBooks()">List Address Books</button>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+<!-- JavaScript Functions -->
+<script>
+    function createAddressBook() {
+      window.location.href = "/create_address_book";
+    }
+
+    function createCampaign() {
+      window.location.href = "/create_campaign";
+    }
+
+    function deleteAddressBook() {
+      window.location.href = "/delete_address_book";
+    }
+
+    function listAddressBooks() {
+      window.location.href = "/list_address_books";
+    }
+</script>
+</body>
+</html>
